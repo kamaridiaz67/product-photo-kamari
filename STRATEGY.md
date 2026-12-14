@@ -1,5 +1,6 @@
-# Strategy
-
-- One specific, relatable detail carries the entry instead of a generic joke.
-- Kept inside the brief limit (120 words): 35 words, 238 characters.
-- Punchline lands at the end; no explanation after it.
+# Strategy: reusable prompt formula
+Bracketed slots make the template copyable for any product shot.
+Lighting, lens and aperture are pinned so results stay consistent.
+True colour and sharp label protect the selling details that matter.
+No hands and no text remove the two commonest generation defects.
+A mug example proves the formula without extra explanation.
